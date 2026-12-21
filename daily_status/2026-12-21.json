@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-21",
+  "detection_count": 10,
+  "event_count": 0,
+  "schema_version": 3,
+  "station_count": 10,
+  "station_counts": {
+    "KMNB": 1,
+    "NACB": 2,
+    "TWGB": 2,
+    "YHNB": 3,
+    "YULB": 2
+  },
+  "status": "SUCCESS",
+  "updated_at": "2026-12-22T00:00:00+08:00"
+}
