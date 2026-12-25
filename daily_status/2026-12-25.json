@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-25",
+  "detection_count": 2,
+  "event_count": 0,
+  "schema_version": 3,
+  "station_count": 2,
+  "station_counts": {
+    "TWGB": 2
+  },
+  "status": "SUCCESS",
+  "updated_at": "2026-12-26T00:00:00+08:00"
+}
